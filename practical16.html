@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Practical 15 - Responsive News Portal (Media Queries)</title>
+ <style>
+ body { font-family: Arial, sans-serif; margin: 0; font-size: 1rem; }
+ .hero { height: 32vh; background: #b71c1c; color: #fff; display: flex; flex-direction: column; justify-content: center;
+align-items: center; text-align: center; padding: 2vw; }
+ .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 3vw; }
+ .article { border: 1px solid #ccc; padding: 1.2rem; border-radius: 6px; }
+ .article img { width: 100%; height: 170px; object-fit: cover; }
+ @media (max-width: 900px) {
+ .news-grid { grid-template-columns: repeat(2, 1fr); }
+ }
+ @media (max-width: 600px) {
+ .news-grid { grid-template-columns: 1fr; }
+ .hero h1 { font-size: 1.4rem; }
+ }
+ </style>
+</head>
+<body>
+ <div class="hero">
+ <h1>Chitkara University Campus Chronicle</h1>
+ <p>B.E. CSE (1st Year) News Desk | Editor: Aarav Sharma (2610990142)</p>
+ </div>
+ <div class="news-grid">
+ <div class="article">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chitkara_University%2C_Punjab_main_internal_road.jpg"
+alt="Chitkara University">
+ <h3>1st Year CSE Hackathon 2026</h3>
+ <p>First-year students at Rajpura campus showcase responsive HTML5 &amp; CSS3 projects.</p>
+ </div>
+ <div class="article">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chitkara_University%2C_Punjab_main_internal_road.jpg"
+alt="Chitkara University">
+ <h3>New Web Lab at Turing Block</h3>
+ <p>High-speed computing systems deployed for 26CSE0106 practical sessions.</p>
+ </div>
+ <div class="article">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chitkara_University%2C_Punjab_main_internal_road.jpg"
+alt="Chitkara University">
+ <h3>Global Engineering Week</h3>
+ <p>Guest sessions by international tech leaders at Exploretorium.</p>
+ </div>
+ </div>
+</body>
+</html>

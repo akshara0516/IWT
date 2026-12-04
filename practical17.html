@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Practical 16 - Pseudo-Classes &amp; Pseudo-Elements</title>
+ <style>
+ body { font-family: Arial, sans-serif; padding: 30px; background: #f9f9f9; }
+ h1::before { content: "★ "; color: #b71c1c; }
+ h1::after { content: " [CSE 1st Year]"; font-size: 16px; color: #555; }
+ .notices li:first-child { font-weight: bold; color: #b71c1c; }
+ .notices li::after { content: " — UPDATED"; background: #ffeb3b; color: #000; font-size: 11px; padding: 2px 6px; marginleft: 8px; border-radius: 3px; }
+ .btn { display: inline-block; padding: 10px 20px; background: #b71c1c; color: #fff; text-decoration: none; border-radius:
+5px; margin-top: 15px; }
+ .btn:hover { background: #212121; }
+ </style>
+</head>
+<body>
+ <h1>Chitkara University Notice Board</h1>
+ <p><strong>Student:</strong> Aarav Sharma (2610990142) | <strong>Branch:</strong> B.E. CSE (1st Year)</p>
+ <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chitkara_University%2C_Punjab_main_internal_road.jpg"
+alt="Chitkara University Campus" width="440">
+ <ul class="notices">
+ <li>IWT (26CSE0106) Practical File Evaluation</li>
+ <li>CSE 1st Year Group G4 Viva Schedule</li>
+ <li>Chitkara Coding Club Registrations</li>
+ </ul>
+ <a href="https://www.chitkara.edu.in/" target="_blank" class="btn">Open Chitkara Portal</a>
+</body>
+</html>

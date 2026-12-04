@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Practical 14 - Responsive Flexbox Catalogue</title>
+ <style>
+ body { font-family: Arial, sans-serif; margin: 0; background: #fafafa; }
+ header { background: #b71c1c; color: #fff; text-align: center; padding: 20px; }
+ .flex-container {
+ display: flex;
+ flex-direction: row;
+ flex-wrap: wrap;
+ justify-content: space-around;
+ align-items: stretch;
+ gap: 20px;
+ padding: 30px;
+ }
+ .menu-card {
+ flex: 1 1 260px;
+ max-width: 320px;
+ background: #fff;
+ border: 1px solid #ddd;
+ border-radius: 8px;
+ padding: 15px;
+ text-align: center;
+ }
+ .menu-card img { width: 100%; height: 150px; object-fit: cover; border-radius: 6px; }
+ </style>
+</head>
+<body>
+ <header>
+ <h1>Chitkara University — SquareOne Campus Menu</h1>
+ <p>Curated by Aarav Sharma (2610990142) | B.E. CSE 1st Year</p>
+ </header>
+ <div class="flex-container">
+ <div class="menu-card">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chitkara_University%2C_Punjab_main_internal_road.jpg"
+alt="Chitkara SquareOne">
+ <h3>Coder's Cold Coffee Combo</h3>
+ <p>Grilled veggie sandwich with chilled coffee.</p>
+ <p><strong>₹90</strong></p>
+ </div>
+ <div class="menu-card">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chitkara_University%2C_Punjab_main_internal_road.jpg"
+alt="Chitkara SquareOne">
+ <h3>Turing Block Masala Dosa</h3>
+ <p>Crispy South Indian dosa with sambar &amp; chutney.</p>
+ <p><strong>₹80</strong></p>
+ </div>
+ <div class="menu-card">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chitkara_University%2C_Punjab_main_internal_road.jpg"
+alt="Chitkara SquareOne">
+ <h3>CSE Hackathon Pizza Meal</h3>
+ <p>7-inch farm fresh pizza with iced lemon tea.</p>
+ <p><strong>₹130</strong></p>
+ </div>
+ </div>
+</body>
+</html>
