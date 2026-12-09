@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Practical 6 - Student Registration Form</title>
+</head>
+<body>
+ <img src="../media/campus.jpg" alt="Chitkara University" width="420">
+ <h1>Chitkara University — Online Student Registration Portal</h1>
+ <p><strong>Branch:</strong> Computer Science &amp; Engineering (CSE) | <strong>Year:</strong> 1st Year</p>
+ <hr>
+ <form action="#" method="post">
+ <label for="sname">Student Full Name:</label><br>
+ <input type="text" id="sname" name="sname" value="Aarav Sharma"><br><br>
+ <label for="roll">University Roll Number:</label><br>
+ <input type="text" id="roll" name="roll" value="216384789"><br><br>
+ <label for="pwd">Create Portal Password:</label><br>
+ <input type="password" id="pwd" name="pwd"><br><br>
+ <label>Gender:</label><br>
+ <input type="radio" id="male" name="gender" value="Male" checked> <label for="male">Male</label>
+ <input type="radio" id="female" name="gender" value="Female"> <label for="female">Female</label><br><br>
+ <label for="group">CSE 1st Year Group:</label><br>
+ <select id="group" name="group">
+ <option value="G1">CSE - Group 1</option>
+ <option value="G2">CSE - Group 2</option>
+ <option value="G3">CSE - Group 3</option>
+ <option value="G4" selected>CSE - Group 4</option>
+ </select><br><br>
+ <label>Technical Societies:</label><br>
+ <input type="checkbox" id="acm" name="club" value="ACM" checked> <label for="acm">Chitkara ACM Chapter</label><br>
+ <input type="checkbox" id="ieee" name="club" value="IEEE"> <label for="ieee">IEEE Student Branch</label><br><br>
+ <label for="addr">Hostel / Address Details:</label><br>
+ <textarea id="addr" name="addr" rows="4" cols="40">Archimedes Hostel, Chitkara University, Punjab</textarea><br><br>
+ <button type="submit">Register Student</button>
+ <button type="reset">Reset Form</button>
+ </form>
+</body>
+</html>

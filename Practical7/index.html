@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Practical 7 - HTML5 Validated Registration Form</title>
+</head>
+<body>
+ <img src="../media/campus.jpg" alt="Chitkara University Campus" width="420">
+ <h1>Chitkara University — Validated Student Registration (CSE 1st Year)</h1>
+ <form action="#" method="post">
+ <label for="fullname">Full Name (3 to 30 alphabets):</label><br>
+ <input type="text" id="fullname" name="fullname" value="Aarav Sharma" minlength="3" maxlength="30" pattern="[A-Za-z\s]+" required><br><br>
+ <label for="rollno">Chitkara Roll Number (9 digits starting with 21):</label><br>
+ <input type="text" id="rollno" name="rollno" value="216384789" pattern="21[0-9]{7}" title="Enter 9 digits starting with 21" required><br><br>
+ <label for="email">Chitkara Email ID:</label><br>
+ <input type="email" id="email" name="email" value="aarav.sharma@chitkara.edu.in" required><br><br>
+ <label for="age">Student Age (17 to 25):</label><br>
+ <input type="number" id="age" name="age" value="18" min="17" max="25" required><br><br>
+ <label for="password">Portal Password (Min 8 characters):</label><br>
+ <input type="password" id="password" name="password" minlength="8" maxlength="20" required><br><br>
+ <label for="mobile">Mobile Number (10 digits):</label><br>
+ <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" placeholder="9876543210" required><br><br>
+ <input type="submit" value="Validate &amp; Submit">
+ </form>
+</body>
+</html>
