@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 1 - Client-Server Architecture and HTTP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Experiment No. 1: Client&ndash;Server Architecture</h1>
+    <p>Akshara Mahesh Tawane | Roll No. 2610990516 | Group G8 | B.E. (CSE) 1st Year</p>
+
+    <h2>Client&ndash;Server Architecture</h2>
+    <p>In the client&ndash;server model, the client (a web browser) sends a request to a server over the internet using the HTTP/HTTPS protocol. The server processes the request and sends back a response containing the requested resource (HTML, CSS, JavaScript, images, JSON, etc.). The browser then renders the response for the user.</p>
+    <div class="flow">
+        <span>User enters URL</span> &rarr; <span>DNS lookup</span> &rarr; <span>TCP connection</span> &rarr;
+        <span>HTTP request</span> &rarr; <span>Server processes</span> &rarr; <span>HTTP response</span> &rarr; <span>Browser renders page</span>
+    </div>
+
+    <div class="two">
+        <div>
+            <h2>Sample HTTP Request</h2>
+            <pre>GET /index.html HTTP/1.1
+Host: www.example.com
+User-Agent: Mozilla/5.0
+Accept: text/html
+Connection: keep-alive</pre>
+        </div>
+        <div>
+            <h2>Sample HTTP Response</h2>
+            <pre>HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Content-Length: 1256
+Server: Apache
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt; ... &lt;/html&gt;</pre>
+        </div>
+    </div>
+
+    <h2>Observed in the Browser Developer Tools (Network tab)</h2>
+    <p>Page loaded: <code>http://localhost:8765/Practical-05/index.html</code> &mdash; press F12, open the Network tab and reload (F5).</p>
+    <table>
+        <tr><th>Name</th><th>Method</th><th>Status</th><th>Type</th><th>Size</th><th>Content-Type</th></tr>
+        <tr><td>index.html</td><td>GET</td><td>200</td><td>document</td><td>0.8 kB</td><td>text/html</td></tr>
+        <tr><td>video-poster.jpg</td><td>GET</td><td>200</td><td>image</td><td>12.0 kB</td><td>image/jpeg</td></tr>
+        <tr><td>nature.jpg</td><td>GET</td><td>200</td><td>image</td><td>150.6 kB</td><td>image/jpeg</td></tr>
+        <tr><td>nature_video.webm</td><td>GET</td><td>200</td><td>media</td><td>332.0 kB</td><td>video/webm</td></tr>
+        <tr><td>nature_ambience.mp3</td><td>GET</td><td>200</td><td>media</td><td>352.4 kB</td><td>audio/mpeg</td></tr>
+    </table>
+
+    <h2>Steps to observe requests using Browser Developer Tools</h2>
+    <ol>
+        <li>Open Google Chrome and visit any website (for example, https://www.example.com).</li>
+        <li>Press F12 (or Ctrl + Shift + I) to open Developer Tools and select the Network tab.</li>
+        <li>Reload the page (F5). All requests are listed with their Name, Status, Type, Size and Time.</li>
+        <li>Click a request to view the Headers tab (method, URL, status code, request and response headers).</li>
+        <li>Open the Preview / Response tab to view the data returned by the server.</li>
+        <li>Use the Timing tab to see the time taken by each phase of the request.</li>
+    </ol>
+
+    <h2>Common HTTP status codes</h2>
+    <p>200 OK &ndash; request successful; 301 &ndash; moved permanently; 304 &ndash; not modified (cached); 404 &ndash; not found; 500 &ndash; internal server error.</p>
+</body>
+</html>
