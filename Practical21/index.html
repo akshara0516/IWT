@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Practical 21 - Cross-Browser &amp; Performance Optimized Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h1>Chitkara University CSE Fest — Optimized Media Page</h1>
+ <p><strong>Student:</strong> Akshara Mahesh Tawane (2610990516) | <strong>Branch:</strong> B.E. CSE (1st Year)</p>
+ <!-- Lazy-loaded image with explicit dimensions -->
+ <img src="../media/nature.jpg" alt="Chitkara University Campus" width="800" height="500" loading="lazy" decoding="async">
+ <!-- Optimized Audio with preload="none" -->
+ <h3>Campus Fest Audio Teaser</h3>
+ <audio controls preload="none">
+ <source src="../media/nature_ambience.mp3" type="audio/mpeg">
+ </audio>
+ <!-- Optimized Video with poster & preload="metadata" -->
+ <h3>Campus Event Highlight Video</h3>
+ <video controls preload="metadata" poster="../media/video-poster.jpg">
+ <source src="../media/nature_video.webm" type="video/webm">
+    <source src="../media/nature_video.mp4" type="video/mp4">
+ </video>
+</body>
+</html>
